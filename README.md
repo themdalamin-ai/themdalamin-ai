@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Md. Al Amin</h1>
-<h3 align="center">Python Automation & AI Engineer · Document Controller · Oracle Aconex / SCM Specialist</h3>
+<h3 align="center">Python Automation & AI Engineer · Full-Stack Web Developer · Accounting & Finance Professional · Document Controller · Oracle Aconex / SCM Specialist</h3>
 
 <p align="center">
   <a href="https://themdalamin.com"><img src="https://img.shields.io/badge/Website-themdalamin.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
@@ -13,10 +13,12 @@
 
 ## 🚀 About Me
 
-I build **Python automation and AI-powered workflows** that remove repetitive work from project operations. With **5.5+ years** of professional experience (**4 years** on major construction projects in Saudi Arabia since December 2022, plus **1.5 years** in banking at **Dutch-Bangla Bank Limited (DBBL)**, Bangladesh), I manage project documentation, technical and QA/QC submissions, procurement, invoicing and close-out, and keep project information accurate, traceable and audit-ready from kick-off to the Taking Over Certificate (TOC).
+I build **Python automation, AI-powered workflows and full-stack web applications** that remove repetitive work from business and project operations. With **5.5+ years** of professional experience (**4 years** on major construction projects in Saudi Arabia since December 2022, plus **1.5 years** in banking at **Dutch-Bangla Bank Limited (DBBL)**, Bangladesh), I manage project documentation, technical and QA/QC submissions, procurement, invoicing and close-out, and keep project information accurate, traceable and audit-ready from kick-off to the Taking Over Certificate (TOC).
 
 - 🤖 Building **advanced AI automation**: LLM-powered workflows, AI agents and API integrations
 - 🐍 Automating reports, registers and document workflows with **Python**, **Power Automate** and **VBA**
+- 🌐 **Full-stack web developer**: responsive front-end interfaces and back-end services, APIs and databases
+- 💰 **Accounting & finance professional**: bookkeeping, invoicing, payments and financial reporting, with banking experience at DBBL
 - 📊 Turning project data into dashboards with **Power BI** and **Advanced Excel**
 - 🏗️ Daily work in **Oracle Aconex**, **Primavera Unifier** and **Oracle Fusion Cloud** (PR / PO / invoicing)
 - 🎓 Diploma in Engineering (Computer Science & Technology), BTEB
@@ -33,6 +35,23 @@ I build **Python automation and AI-powered workflows** that remove repetitive wo
 ![API Integrations](https://img.shields.io/badge/API%20Integrations-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
 ![VBA](https://img.shields.io/badge/VBA-867DB1?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+**Web Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Front-End](https://img.shields.io/badge/Front--End-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Back-End](https://img.shields.io/badge/Back--End-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Databases](https://img.shields.io/badge/Databases-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Accounting & Finance**
+
+![Accounting](https://img.shields.io/badge/Accounting-2E7D32?style=flat-square&logo=cashapp&logoColor=white)
+![Financial Reporting](https://img.shields.io/badge/Financial%20Reporting-1565C0?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Invoicing & Payments](https://img.shields.io/badge/Invoicing%20%26%20Payments-6A1B9A?style=flat-square&logo=oracle&logoColor=white)
+![Banking](https://img.shields.io/badge/Banking-00695C?style=flat-square&logo=bankofamerica&logoColor=white)
 
 **Data & Reporting**
 
@@ -63,6 +82,8 @@ I build **Python automation and AI-powered workflows** that remove repetitive wo
 | Power Automate flows across Microsoft 365 | Procurement & contract administration |
 | Project controls & reporting dashboards | Client / vendor payments & invoicing |
 | Data cleaning and register generation | Project handover & TOC close-out |
+| Front-end websites & web apps | Accounting, bookkeeping & financial reporting |
+| Back-end services, APIs & databases | Budgets, payments & finance operations |
 
 ---
 
@@ -89,5 +110,5 @@ I build **Python automation and AI-powered workflows** that remove repetitive wo
 
 ## 📫 Let's Connect
 
-Open to **Python automation, AI integration and document control** projects.
+Open to **Python automation, AI integration, web development, accounting & finance and document control** projects.
 Reach me at **[info@themdalamin.com](mailto:info@themdalamin.com)** or visit **[themdalamin.com](https://themdalamin.com)**.
