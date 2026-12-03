@@ -91,7 +91,7 @@ I build **Python automation, AI-powered workflows and full-stack web application
 
 | Period | Organization | Field | Location |
 |---|---|---|---|
-| Dec 2022 – Present (4 years) | Construction projects: The Red Sea Global (RSG), Roshn Front, Al Mozaini | Document Control, Oracle Aconex / SCM Operations, Automation | 🇸🇦 Saudi Arabia |
+| Dec 2022 – Present (4 years) | Construction projects: The Red Sea Global (RSG), Roshn Front, Al Mozaini / RIYMAR Real Estate | Document Control, Oracle Aconex / SCM Operations, Automation | 🇸🇦 Saudi Arabia |
 | 1.5 years | Dutch-Bangla Bank Limited (DBBL) | Banking | 🇧🇩 Bangladesh |
 
 ---
@@ -103,7 +103,7 @@ I build **Python automation, AI-powered workflows and full-stack web application
 | Turtle Bay Red Sea Hospital | The Red Sea Global (RSG) | Document Controller / Secretary | Mar 2025 – Sep 2026 |
 | Turtle Bay OAF & Training Centre | The Red Sea Global (RSG) | Document Controller / Secretary | Feb 2024 – May 2025 |
 | Bayut Al-Hay, Sedra | Roshn Front | Document Controller / Administrator | Apr 2023 – Jan 2024 |
-| East Gate | Al Mozaini | Document Controller / Administrator | Dec 2022 – Mar 2023 |
+| East Gate | Al Mozaini / RIYMAR Real Estate Company | Document Controller / Administrator | Dec 2022 – Mar 2023 |
 
 📌 **5.5+ years** experience · **1,000+** workforce documents administered · **4** major projects · **4** languages
 
