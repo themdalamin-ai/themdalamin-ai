@@ -13,7 +13,7 @@
 
 ## 🚀 About Me
 
-I build **Python automation and AI-powered workflows** that remove repetitive work from project operations. With about **3 years** on major construction projects in Saudi Arabia, I manage project documentation, technical and QA/QC submissions, procurement, invoicing and close-out, and keep project information accurate, traceable and audit-ready from kick-off to the Taking Over Certificate (TOC).
+I build **Python automation and AI-powered workflows** that remove repetitive work from project operations. With **5.5+ years** of professional experience (**4 years** on major construction projects in Saudi Arabia since December 2022, plus **1.5 years** in banking at **Dutch-Bangla Bank Limited (DBBL)**, Bangladesh), I manage project documentation, technical and QA/QC submissions, procurement, invoicing and close-out, and keep project information accurate, traceable and audit-ready from kick-off to the Taking Over Certificate (TOC).
 
 - 🤖 Building **advanced AI automation**: LLM-powered workflows, AI agents and API integrations
 - 🐍 Automating reports, registers and document workflows with **Python**, **Power Automate** and **VBA**
@@ -66,6 +66,15 @@ I build **Python automation and AI-powered workflows** that remove repetitive wo
 
 ---
 
+## 🧑‍💼 Work Experience
+
+| Period | Organization | Field | Location |
+|---|---|---|---|
+| Dec 2022 – Present (4 years) | Construction projects: The Red Sea Global (RSG), Roshn Front | Document Control, Oracle Aconex / SCM Operations, Automation | 🇸🇦 Saudi Arabia |
+| 1.5 years | Dutch-Bangla Bank Limited (DBBL) | Banking | 🇧🇩 Bangladesh |
+
+---
+
 ## 🏗️ Project Experience
 
 | Project | Client | Role | Period |
@@ -74,7 +83,7 @@ I build **Python automation and AI-powered workflows** that remove repetitive wo
 | Turtle Bay OAF & Training Centre | The Red Sea Global (RSG) | Document Controller / Secretary | Feb 2024 – May 2025 |
 | Bayut Al-Hay, Sedra | Roshn Front | Document Controller / Administrator | Apr 2023 – Jan 2024 |
 
-📌 **1,000+** workforce documents administered · **3** major projects · **4** languages
+📌 **5.5+ years** experience · **1,000+** workforce documents administered · **3** major projects · **4** languages
 
 ---
 
